@@ -200,14 +200,13 @@ border:1px solid white;
 position: relative;
 top: -8em;
 left: 138px;
-
 }
 
 .in {
-background: #FFF;
-color: #000;
+background: #ffffff; /* background color in the introduction box */
+color: #000000; /* text color in the introduction box */
 padding:5px;
-border:1px solid black;
+border:1px solid rgb(0, 0, 0); /* border color in the introduction box */
 font-family: pixel;
 line-height: 1.125em;
 height:91px; /* set height to "height:fit-content;" to expand with text size */
@@ -217,10 +216,10 @@ box-shadow: inset 13px 0 6px -10px rgb(66 66 66 / 30%), inset -13px 0 6px -10px 
 
 .intro {
 /* "introduction" text */
-  background-image: radial-gradient(#2938c1 30%, transparent 70%);
+  background-image: radial-gradient(#2938c1 30%, transparent 70%); /* background for the "introduction" text */
   font-family: starborn;
-  color: white;
-  -webkit-text-stroke: 1px black;
+  color: rgb(255, 255, 255); /* changes text color for the "introduction" text */
+  -webkit-text-stroke: 1px rgb(51, 26, 179); /* changes outline color for the "introduction" text */
   text-align: center;
   font-size: 1.5em;
   margin-bottom: 5px;
@@ -230,7 +229,7 @@ mark
 {
 /* highlighted text in the "introduction" box */
 font-family: Frighted;
-  background: linear-gradient(#3172eb 50%, white);
+  background: linear-gradient(#2938c1 50%, rgb(255, 255, 255));
   -webkit-background-clip: text;
   background-clip: text; 
   -webkit-text-fill-color: transparent;
@@ -244,7 +243,7 @@ font-family: Frighted;
   padding: 1em 0.55em 1em 0.55em;
   width: 19.5em;
   height: 19.5em;
-  background: #3172eb; /* ipad background color that is referenced in .apple (man this keeps moving sooo)*/
+  background: #098890; /* ipad background color that is referenced in .apple (man this keeps moving sooo)*/
 }
 
 .apple
@@ -253,7 +252,7 @@ font-family: Frighted;
   height: 16.5em;
   background: white;
   border-radius: 2px;
-  border: 2px inset #3172eb; /* have this the same color as the ipad background */
+  border: 2px inset #098890; /* have this the same color as the ipad background */
 }
 
 .four
@@ -314,10 +313,12 @@ font-family: Frighted;
 button
 {
   /* buttons */
-  border-radius: 50px;
+  border-radius: 41px;
   border: 2px solid black;
-  background-image: url('https://alyhiaspics.carrd.co/assets/images/gallery01/19985db0.png?v=29950076');
+  background-image: url('images/button-glossy.png');
   background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   font-family: pixel;
 font-size: 1.25em;
 color: white;
@@ -419,10 +420,10 @@ font-weight:bold;
 
 <div class="container">
 
-  <div class="container-one"> <!--This is the main container, and is the border and the title--> 
-    <img src="images/jinglebells.webp"><img src="images/jinglebells.webp"><img src="images/jinglebells.webp"><img src="images/jinglebells.webp">
-    <div id="name">alyhias' website!</div>
-  </div>
+<div class="container-one"> <!--This is the main container, and is the border and the title--> 
+  <img src="images/jinglebells.webp"><img src="images/jinglebells.webp"><img src="images/jinglebells.webp"><img src="images/jinglebells.webp">
+  <div id="name">alyhias' website!</div>
+</div>
 
 <!--This is the image of me-->
 <div class="outer"><div class="inner"></div></div>
@@ -433,6 +434,32 @@ idk why you here but hi! My name is <mark>Alyhias</mark> which if you couldn't t
 Anyways, I dont know what is going to be put on this website yet, but you should check back later to see if anything has been added! Thanks for stopping by. <img src="images/lil-hamster.gif">
 </div></div>
 
+<!-- ipad screen with message bubbles - at 40 mins in the video-->
+<div class="four">
+  <div class="ipad">
+    <div class="apple"></div>
+    <div class="chat"><div class="bubble">receiving message</div> <div class="bubble2">sending message u can add a link <a href="link goes here" target="_blank">like this</a> 
+    <img src="PIXEL IMG HERE" style="width: 15px;"></div><div class="bubble">receiving message</div><div class="bubble2">sending message here <img src="PIXEL IMG HERE" style="width: 15px;"> 
+    </div><div class="bubble">receiving message</div><div class="bubble2">here are some more <a href="link goes here" target="_blank">links</a> <img src="PIXEL LINK HERE" style="width: 15px;"> </div></div>
+</div></div>
+
+<!-- container with buttons (for navigation to other website pages or ur socials) -->
+<div class="navi"><img src="images/randomborder.png" style="width:281px"> <a href="https://www.instagram.com/alyhiastb/" target="_blank"><button><img src="images/mini-computer.gif"> Instagram</button></a> 
+<a href="mailto:alyhias@alyhias.net" target="_blank"><button><img src="images/rainbow-mail.gif"> email</button></a> 
+</div>
+
+<!-- container with scroll container on the inside -->
+<div class="comm"><div class="imagemask">title here</div><div class="top"><img src="LETTER IMGS HERE"></div><div class="bottom">
+<hello>1.</hello> info text here another <a href="link goes here" target="_blank"><bye>link example</bye></a><br><hello>2.</hello> 
+u can also just do a normal <bye>highlight</bye> like this <img src="PIXEL IMG HERE"><br><hello>3.</hello> one more 
+<a href="link goes here" target="_blank"><bye>link</bye></a><br><hello>4.</hello> info text here <br><hello>5.</hello> u can <bye>add</bye> 
+or delete as much content as u want! <img src="PIXEL IMG HERE"> </div><br>
+</div>
+
+<!-- big image in middle -->
+<img src="BG IMG HERE" style="position:relative; top: -58.5em; left: 340px; width: 245px; height: 352px;">
+<img src="HEART IMG HERE (aka some shape or frame - this one is optional)" style="position:relative; top: -62.75em; left: 94px; width: 240px;">
+<img src="DOLL IMG HERE" style="position:relative; top: -60.75em; left: -112px; width: 140px;">
 
 </div>
 </body>
